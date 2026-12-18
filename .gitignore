@@ -1,5 +1,24 @@
-requirements.md
-file
+# local / IDE
 .vscode/
-ceshi.cpp
-ceshi
+requirements.md
+
+# build artifacts
+build/
+cmake-build-debug/
+cmake-build-release/
+code
+*.o
+*.out
+*.exe
+
+# generated data files
+data/
+*.dat
+book
+
+# pre-task binaries and local test data
+前置作业/Blocklist
+前置作业/blocklist_test
+前置作业/file
+前置作业/ceshi
+前置作业/ceshi.cpp
