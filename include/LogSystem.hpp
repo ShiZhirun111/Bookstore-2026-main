@@ -32,13 +32,13 @@ class logSystem {
 
     financeRecord getFinance(int id);
     operationRecord getOperation(int id);
-    void printMoney(long long money);
 
   public:
     logSystem() : financeFile("financeFile.dat"), operationFile("operationFile.dat") {
         financeFile.get_info(financeCnt, 1);
         operationFile.get_info(operationCnt, 1);
     }
+    void printMoney(long long money);
     int recordFinance(financeRecord record);      // 添加交易，返回交易编号
     void recordOperation(operationRecord record); // 添加操作日志
     void showFinance();                           // 查询全部交易记录

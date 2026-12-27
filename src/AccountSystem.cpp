@@ -133,7 +133,7 @@ bool accountSystem::changePassword(const std::string &userID, const std::string 
     return false;
 }
 
-bool accountSystem::changePassword(const std::string &userID, const std::string &newPassword, std::string currentPassword) {
+bool accountSystem::changePassword(const std::string &userID, std::string currentPassword, const std::string &newPassword) {
     if (getPrivilege() < 1) {
         return false;
     }

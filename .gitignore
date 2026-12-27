@@ -22,3 +22,10 @@ book
 前置作业/file
 前置作业/ceshi
 前置作业/ceshi.cpp
+
+# Local Bookstore public tests and run_tests artifacts
+/testcases/
+/test_data/
+/test_output/
+/testcases.zip
+/TestPoints.zip

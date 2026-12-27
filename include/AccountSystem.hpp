@@ -52,6 +52,6 @@ class accountSystem {
     bool registerUser(const std::string &userID, const std::string &password, std::string username);
     bool addUser(const std::string &userID, const std::string &password, int privilege, std::string username);
     bool changePassword(const std::string &userID, const std::string &newPassword);
-    bool changePassword(const std::string &userID, const std::string &newPassword, std::string currentPassword);
+    bool changePassword(const std::string &userID, std::string currentPassword, const std::string &newPassword);
     bool deleteUser(const std::string &userID);
 };

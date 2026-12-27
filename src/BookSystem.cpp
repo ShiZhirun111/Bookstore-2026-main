@@ -58,6 +58,15 @@ long long bookSystem::parseMoney(std::string money) {
     }
 }
 
+std::string bookSystem::getISBN(int offset) {
+    if (offset == -1) {
+        return {};
+    }
+    book temp;
+    bookFile.read(temp, offset);
+    return temp.ISBN;
+}
+
 int bookSystem::selectBook(const std::string &ISBN) {
     int offset = findBook(ISBN);
     if (offset != -1) {

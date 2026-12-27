@@ -28,10 +28,11 @@ class bookSystem {
     int findBook(const std::string &ISBN);
     std::vector<std::string> splitKeywords(const std::string &keywords); // 切分图书关键词
     void printBook(book b);
-    long long parseMoney(std::string money); // 将保存金额的字符串转为以分为单位的金额
 
   public:
     bookSystem() : bookFile("bookFile.dat"), ISBNIndex("ISBNIndex.dat"), nameIndex("nameIndex.dat"), authorIndex("authorIndex.dat"), keywordIndex("keywordIndex.dat") {}
+    long long parseMoney(std::string money); // 将保存金额的字符串转为以分为单位的金额
+    std::string getISBN(int offset);
     int selectBook(const std::string &ISBN);
     bool modify(int offset, const std::map<optionType, std::string> &options);
     void show(const std::map<optionType, std::string> &options);
