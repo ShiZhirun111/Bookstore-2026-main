@@ -19,8 +19,8 @@ struct operationRecord { // 记录用户的操作
     char userID[31] = {};
     int privilege = 0;
     commandType operation = commandType::invalid;
-    char object[65] = {};
-    int financeID = 0; // 交易编号
+    char object[65] = {};// 被操作的对象，可以是用户ID，也可以是ISBN，查询条件。
+    int financeID = 0; // 交易编号，只有buy和import才有
 };
 
 class logSystem {
@@ -32,6 +32,10 @@ class logSystem {
 
     financeRecord getFinance(int id);
     operationRecord getOperation(int id);
+    std::string commandToString(commandType type);
+    std::string moneyToString(long long money);
+    void printOperation(int id, const operationRecord &record);
+    void printFinance(int id, const financeRecord &record);
 
   public:
     logSystem() : financeFile("financeFile.dat"), operationFile("operationFile.dat") {

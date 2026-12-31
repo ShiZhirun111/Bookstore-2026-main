@@ -14,9 +14,9 @@ class bookstoreSystem {
     bookSystem books;
     logSystem logs;
 
-    bool executeAccount(const command &cmd);
-    bool executeBook(const command &cmd);
-    bool executeLog(const command &cmd);
+    bool executeAccount(const command &cmd, operationRecord &record);
+    bool executeBook(const command &cmd, operationRecord &record);
+    bool executeLog(const command &cmd, operationRecord &record);
 
   public:
     bool execute(const std::string &line);
